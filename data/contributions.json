@@ -1,6 +1,6 @@
 {
   "username": "Mr-IR0k-oo1",
-  "fetched_at": "2026-12-07",
+  "fetched_at": "2026-12-08",
   "days": [
     {
       "date": "2025-12-07",
@@ -1829,14 +1829,19 @@
     },
     {
       "date": "2026-12-07",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 2
+    },
+    {
+      "date": "2026-12-08",
+      "level": 1,
+      "count": 2
     }
   ],
   "stats": {
-    "total": 1496,
-    "current_streak": 0,
-    "longest_streak": 142,
+    "total": 1498,
+    "current_streak": 144,
+    "longest_streak": 144,
     "best_day": {
       "date": "2026-04-20",
       "level": 4
@@ -1854,7 +1859,7 @@
       "2026-09": 81,
       "2026-10": 80,
       "2026-11": 82,
-      "2026-12": 22
+      "2026-12": 26
     }
   }
 }
